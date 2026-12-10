@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="دیجی‌استور — فروشگاه آنلاین تخصصی گوشی موبایل، لپ‌تاپ، تجهیزات صوتی و گجت‌های هوشمند با ضمانت اصالت و ارسال سریع"
+    />
+    <title>دیجی‌استور | فروشگاه تخصصی محصولات دیجیتال</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Announce Bar -->
+    <div class="announce-bar" role="region" aria-label="اطلاعیه ویژه">
+      <div class="container announce-inner">
+        <span class="announce-tag">پیشنهاد ویژه</span>
+        <p>
+          جشنواره فروش زمستانی — تا <strong>۴۰٪ تخفیف</strong> + ارسال اکسپرس
+          رایگان برای سفارش‌های بالای ۲ میلیون تومان
+        </p>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="container header-inner">
+        <a href="#home" class="logo" aria-label="صفحه اصلی دیجی‌استور">
+          <div class="logo-icon">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <line x1="8" y1="21" x2="16" y2="21" />
+              <line x1="12" y1="17" x2="12" y2="21" />
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-title">دیجی‌استور</span>
+            <span class="logo-subtitle">مرجع تخصصی تکنولوژی</span>
+          </div>
+        </a>
+
+        <div class="search-box" role="search">
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input
+            type="text"
+            id="search-input"
+            placeholder="جستجوی محصول، برند یا مدل... (مثلاً مک‌بوک)"
+            aria-label="جستجوی محصول"
+          />
+          <button
+            type="button"
+            class="search-clear"
+            id="search-clear"
+            aria-label="پاک کردن جستجو"
+            hidden
+          >
+            ✕
+          </button>
+        </div>
+
+        <nav class="nav" id="nav-menu" aria-label="منوی اصلی">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link active">خانه</a></li>
+            <li><a href="#categories" class="nav-link">دسته‌بندی‌ها</a></li>
+            <li><a href="#products" class="nav-link">محصولات</a></li>
+            <li><a href="#deals" class="nav-link">شگفت‌انگیز</a></li>
+            <li><a href="#features" class="nav-link">خدمات ما</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="icon-action-btn"
+            id="wishlist-btn"
+            aria-label="علاقه‌مندی‌ها"
+            title="علاقه‌مندی‌ها"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+              />
+            </svg>
+            <span class="action-badge wishlist-badge" id="wishlist-count" hidden
+              >۰</span
+            >
+          </button>
+          <button class="cart-btn" id="cart-btn" aria-label="سبد خرید">
+            <svg
+              width="21"
+              height="21"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="9" cy="21" r="1" />
+              <circle cx="20" cy="21" r="1" />
+              <path
+                d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+              />
+            </svg>
+            <span class="cart-label">سبد خرید</span>
+            <span class="cart-count" id="cart-count" hidden>۰</span>
+          </button>
+          <button
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="باز کردن منو"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Search Bar -->
+      <div class="mobile-search-wrap">
+        <div class="container">
+          <div class="search-box mobile-search-box">
+            <svg
+              width="17"
+              height="17"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input
+              type="text"
+              id="mobile-search-input"
+              placeholder="جستجو در بین محصولات دیجیتال..."
+              aria-label="جستجوی موبایل"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-ambient hero-ambient-1"></div>
+      <div class="hero-ambient hero-ambient-2"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span>ضمانت اصالت کالا + ۱۸ ماه گارانتی شرکتی</span>
+          </div>
+          <h1>
+            تجربه خرید هوشمند<br /><span class="gradient-text"
+              >جدیدترین گجت‌های روز</span
+            >
+          </h1>
+          <p class="hero-desc">
+            مجموعه‌ای منتخب از پرچمداران موبایل، لپ‌تاپ‌های حرفه‌ای، هدفون‌های
+            استودیویی و ساعت‌های هوشمند با ارسال فوری و مشاوره تخصصی پیش از
+            خرید.
+          </p>
+          <div class="hero-buttons">
+            <a href="#products" class="btn btn-primary btn-lg">
+              <span>کاوش در فروشگاه</span>
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+              >
+                <line x1="19" y1="12" x2="5" y2="12" />
+                <polyline points="12 19 5 12 12 5" />
+              </svg>
+            </a>
+            <a href="#deals" class="btn btn-glass btn-lg"
+              >پیشنهاد شگفت‌انگیز امروز</a
+            >
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-box">
+              <strong data-count="12500" data-suffix="+">۰</strong
+              ><span>کالای موجود</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-box">
+              <strong data-count="98000" data-suffix="+">۰</strong
+              ><span>خریدار راضی</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-box">
+              <strong data-count="4.9" data-decimal="1">۰</strong
+              ><span>امتیاز رضایت</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-showcase">
+            <div class="hero-main-photo">
+              <img
+                src="assets/images/photo-1517336714731-489689fd1ca8.jpg"
+                alt="مک‌بوک پرو در فضای کاری مدرن"
+                loading="eager"
+              />
+              <div class="hero-photo-overlay">
+                <span class="showcase-tag">پرفروش‌ترین هفته</span>
+                <div class="showcase-meta">
+                  <div>
+                    <strong>مک‌بوک ایر M3 — ۱۳ اینچ</strong>
+                    <span>پردازنده ۸ هسته‌ای • حافظه ۵۱۲ گیگابایت</span>
+                  </div>
+                  <span class="showcase-price">۷۸,۰۰۰,۰۰۰ تومان</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-float-card hero-float-top">
+              <img
+                src="assets/images/photo-1505740420928-5e560c06d30e.jpg"
+                alt="هدفون بی‌سیم"
+              />
+              <div>
+                <strong>هدفون سونی XM5</strong>
+                <span>حذف نویز فعال • ۳۰٪ تخفیف</span>
+              </div>
+            </div>
+
+            <div class="hero-float-card hero-float-bottom">
+              <img
+                src="assets/images/photo-1546868871-7041f2a55e12.jpg"
+                alt="ساعت هوشمند"
+              />
+              <div>
+                <strong>اپل واچ سری ۹</strong>
+                <span>ارسال فوری رایگان</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Strip -->
+    <div class="brands-strip">
+      <div class="container brands-inner">
+        <span class="brands-label">برندهای منتخب:</span>
+        <div class="brands-list">
+          <span>APPLE</span>
+          <span>SAMSUNG</span>
+          <span>SONY</span>
+          <span>ASUS</span>
+          <span>XIAOMI</span>
+          <span>LOGITECH</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <section class="categories section-padding" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-pill">دسته‌بندی محصولات</span>
+          <h2>خرید بر اساس دسته‌بندی</h2>
+          <p>دسترسی سریع به جدیدترین کالاهای دیجیتال در ۵ گروه تخصصی</p>
+        </div>
+        <div class="category-grid">
+          <a href="#products" class="category-card" data-cat-filter="mobile">
+            <div class="category-thumb">
+              <img
+                src="assets/images/photo-1511707171634-5f897ff02aa9.jpg"
+                alt="گوشی موبایل"
+                loading="lazy"
+              />
+            </div>
+            <div class="category-info">
+              <h3>گوشی موبایل</h3>
+              <span class="category-count">۳۲۰ مدل موجود</span>
+            </div>
+          </a>
+          <a href="#products" class="category-card" data-cat-filter="laptop">
+            <div class="category-thumb">
+              <img
+                src="assets/images/photo-1496181133206-80ce9b88a853.jpg"
+                alt="لپ‌تاپ و کامپیوتر"
+                loading="lazy"
+              />
+            </div>
+            <div class="category-info">
+              <h3>لپ‌تاپ و کامپیوتر</h3>
+              <span class="category-count">۱۸۰ مدل موجود</span>
+            </div>
+          </a>
+          <a href="#products" class="category-card" data-cat-filter="audio">
+            <div class="category-thumb">
+              <img
+                src="assets/images/photo-1583394838336-acd977736f90.jpg"
+                alt="صوتی و هدفون"
+                loading="lazy"
+              />
+            </div>
+            <div class="category-info">
+              <h3>صوتی و هدفون</h3>
+              <span class="category-count">۲۴۰ مدل موجود</span>
+            </div>
+          </a>
+          <a href="#products" class="category-card" data-cat-filter="wearable">
+            <div class="category-thumb">
+              <img
+                src="assets/images/photo-1523275335684-37898b6baf30.jpg"
+                alt="گجت پوشیدنی"
+                loading="lazy"
+              />
+            </div>
+            <div class="category-info">
+              <h3>گجت پوشیدنی</h3>
+              <span class="category-count">۹۵ مدل موجود</span>
+            </div>
+          </a>
+          <a href="#products" class="category-card" data-cat-filter="accessory">
+            <div class="category-thumb">
+              <img
+                src="assets/images/photo-1587829741301-dc798b83add3.jpg"
+                alt="لوازم جانبی"
+                loading="lazy"
+              />
+            </div>
+            <div class="category-info">
+              <h3>لوازم جانبی</h3>
+              <span class="category-count">۴۱۰ مدل موجود</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deals / Countdown -->
+    <section class="deals section-padding" id="deals">
+      <div class="container">
+        <div class="deals-card">
+          <div class="deals-info">
+            <div class="deals-eyebrow">
+              <span class="live-dot"></span>
+              <span>پیشنهاد شگفت‌انگیز محدود</span>
+            </div>
+            <h2>هدفون بی‌سیم استودیویی پرو ماکس</h2>
+            <p>
+              تجربه صدای فراگیر با فناوری حذف نویز تطبیقی، باتری ۴۰ ساعته و
+              طراحی ارگونومیک برای استفاده طولانی‌مدت.
+            </p>
+            <div
+              class="countdown"
+              id="countdown"
+              aria-label="زمان باقی‌مانده پیشنهاد"
+            >
+              <div class="count-box">
+                <strong id="cd-hours">۰۰</strong><span>ساعت</span>
+              </div>
+              <span class="count-sep">:</span>
+              <div class="count-box">
+                <strong id="cd-mins">۰۰</strong><span>دقیقه</span>
+              </div>
+              <span class="count-sep">:</span>
+              <div class="count-box">
+                <strong id="cd-secs">۰۰</strong><span>ثانیه</span>
+              </div>
+            </div>
+            <div class="deals-price">
+              <span class="price-old">۸,۵۰۰,۰۰۰ تومان</span>
+              <span class="price-new">۵,۹۵۰,۰۰۰ تومان</span>
+              <span class="discount-badge">۳۰٪ تخفیف</span>
+            </div>
+            <div class="deals-actions">
+              <button
+                class="btn btn-accent btn-lg"
+                data-add-cart="هدفون بی‌سیم استودیویی پرو ماکس"
+                data-price="5950000"
+                data-img="assets/images/photo-1505740420928-5e560c06d30e.jpg"
+              >
+                افزودن به سبد خرید
+              </button>
+              <span class="stock-note">تنها ۴ عدد در انبار باقی مانده است</span>
+            </div>
+          </div>
+          <div class="deals-visual">
+            <div class="deals-img-frame">
+              <img
+                src="assets/images/photo-1505740420928-5e560c06d30e.jpg"
+                alt="هدفون بی‌سیم استودیویی پرو ماکس"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products section-padding" id="products">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-pill">فروشگاه آنلاین</span>
+          <h2>محصولات منتخب و پرفروش</h2>
+          <p>
+            امکان فیلتر بر اساس دسته‌بندی، مرتب‌سازی قیمت و مشاهده سریع مشخصات
+            فنی
+          </p>
+        </div>
+
+        <div class="products-toolbar">
+          <div
+            class="filter-tabs"
+            id="filter-tabs"
+            role="tablist"
+            aria-label="فیلتر دسته‌بندی محصولات"
+          >
+            <button class="tab-btn active" data-filter="all" role="tab">
+              همه محصولات
+            </button>
+            <button class="tab-btn" data-filter="mobile" role="tab">
+              موبایل
+            </button>
+            <button class="tab-btn" data-filter="laptop" role="tab">
+              لپ‌تاپ
+            </button>
+            <button class="tab-btn" data-filter="audio" role="tab">صوتی</button>
+            <button class="tab-btn" data-filter="wearable" role="tab">
+              پوشیدنی
+            </button>
+            <button class="tab-btn" data-filter="accessory" role="tab">
+              لوازم جانبی
+            </button>
+          </div>
+
+          <div class="toolbar-controls">
+            <span class="results-count" id="results-count">نمایش ۱۶ محصول</span>
+            <select
+              id="sort-select"
+              class="sort-select"
+              aria-label="مرتب‌سازی محصولات"
+            >
+              <option value="featured">مرتب‌سازی: پیشنهادی</option>
+              <option value="price-asc">ارزان‌ترین</option>
+              <option value="price-desc">گران‌ترین</option>
+              <option value="rating">بیشترین امتیاز</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="products-grid" id="products-grid"><!-- JS renders --></div>
+
+        <div class="no-results" id="no-results" hidden>
+          <h3>محصولی با این مشخصات پیدا نشد</h3>
+          <p>عبارت جستجو را تغییر دهید یا فیلترها را بازنشانی کنید.</p>
+          <button type="button" class="btn btn-glass" id="reset-filters-btn">
+            نمایش همه محصولات
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features section-padding" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-pill">تجربه خرید مطمئن</span>
+          <h2>چرا مشتریان دیجی‌استور را انتخاب می‌کنند؟</h2>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="1" y="3" width="15" height="13" />
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+                <circle cx="5.5" cy="18.5" r="2.5" />
+                <circle cx="18.5" cy="18.5" r="2.5" />
+              </svg>
+            </div>
+            <h3>ارسال اکسپرس و بیمه‌شده</h3>
+            <p>
+              تحویل ۳ ساعته در تهران و ارسال فوری به سراسر کشور با بسته‌بندی
+              ایمن و بیمه کامل کالا
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <polyline points="9 12 11 14 15 10" />
+              </svg>
+            </div>
+            <h3>ضمانت اصالت و رجیستری</h3>
+            <p>
+              تمامی کالاها پلمپ، اورجینال و دارای گارانتی معتبر ۱۸ ماهه و کد
+              فعال‌سازی همتا هستند
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <polyline points="1 4 1 10 7 10" />
+                <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10" />
+              </svg>
+            </div>
+            <h3>۷ روز ضمانت بازگشت وجه</h3>
+            <p>
+              در صورت مغایرت فنی یا عدم رضایت، امکان تعویض یا بازگشت کامل وجه
+              بدون پیچیدگی فراهم است
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg
+                width="26"
+                height="26"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <rect x="1" y="4" width="22" height="16" rx="2" ry="2" />
+                <line x1="1" y1="10" x2="23" y2="10" />
+              </svg>
+            </div>
+            <h3>پرداخت امن و اقساطی</h3>
+            <p>
+              امکان خرید اعتباری در ۴ قسط بدون ضامن و پرداخت آنلاین از طریق
+              درگاه‌های رسمی بانکی
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <div class="container newsletter-card">
+        <div class="newsletter-copy">
+          <span class="newsletter-badge">باشگاه مشتریان</span>
+          <h2>از تخفیف‌های ویژه زودتر باخبر شوید</h2>
+          <p>
+            با عضویت در خبرنامه، کد تخفیف ۵۰۰ هزار تومانی اولین خرید را دریافت
+            کنید.
+          </p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <input
+            type="email"
+            id="newsletter-email"
+            placeholder="نشانی ایمیل خود را وارد کنید..."
+            required
+            aria-label="ایمیل"
+          />
+          <button type="submit" class="btn btn-primary">دریافت کد تخفیف</button>
+        </form>
+        <p class="newsletter-msg" id="newsletter-msg" hidden></p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="logo footer-logo">
+            <div class="logo-icon">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+              >
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </div>
+            <span class="logo-title">دیجی‌استور</span>
+          </div>
+          <p class="footer-desc">
+            مرجع تخصصی نقد، بررسی و فروش آنلاین کالای دیجیتال با تضمین بهترین
+            قیمت بازار و پشتیبانی ۲۴ ساعته.
+          </p>
+        </div>
+        <div>
+          <h4>دسترسی سریع</h4>
+          <ul class="footer-links">
+            <li><a href="#categories">دسته‌بندی کالاها</a></li>
+            <li><a href="#products">جدیدترین محصولات</a></li>
+            <li><a href="#deals">پیشنهاد شگفت‌انگیز</a></li>
+            <li><a href="#features">ضمانت‌ها و خدمات</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>پشتیبانی و ارتباط</h4>
+          <p>تلفن پشتیبانی: ۰۲۱-۹۱۰۰۰۰۰۰</p>
+          <p>ایمیل: support@digistore-demo.ir</p>
+          <p>نشانی: تهران، خیابان ولیعصر، برج فناوری، طبقه ۴</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>© دیجی‌استور — طراحی شده با تمرکز بر تجربه کاربری مدرن</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div class="modal-overlay" id="qv-overlay"></div>
+    <div
+      class="quick-view-modal"
+      id="qv-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="qv-title"
+    >
+      <button class="modal-close" id="qv-close" aria-label="بستن پنجره">
+        ✕
+      </button>
+      <div class="qv-body" id="qv-body"></div>
+    </div>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="سبد خرید">
+      <div class="cart-header">
+        <div>
+          <h3>سبد خرید شما</h3>
+          <span class="cart-subtitle" id="cart-subtitle"
+            >۰ کالا انتخاب شده</span
+          >
+        </div>
+        <button class="cart-close" id="cart-close" aria-label="بستن">✕</button>
+      </div>
+
+      <div class="shipping-progress" id="shipping-progress">
+        <p id="shipping-text">
+          تا ارسال رایگان <strong>۲,۰۰۰,۰۰۰ تومان</strong> فاصله دارید
+        </p>
+        <div class="progress-track">
+          <div class="progress-fill" id="shipping-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div class="cart-items" id="cart-items"></div>
+
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span>مبلغ قابل پرداخت:</span>
+          <strong id="cart-total">۰ تومان</strong>
+        </div>
+        <button class="btn btn-primary btn-block" id="checkout-btn">
+          تکمیل سفارش و پرداخت
+        </button>
+      </div>
+    </aside>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <button id="to-top" aria-label="بازگشت به بالا">
+      <svg
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.4"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <polyline points="18 15 12 9 6 15" />
+      </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
