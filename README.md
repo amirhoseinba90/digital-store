@@ -84,7 +84,7 @@ DigiStore is currently a front-end demonstration project.
 
 ## 👨‍💻 Developer
 
-**Amirhosein Bagheri**
+**Amirhosein Baghjari**
 
 Designed and developed with a focus on modern web design, responsive layouts, and interactive user experiences.
 
